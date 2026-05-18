@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>For You 💙</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #0b1020, #1e3a8a);
+    font-family: Arial, sans-serif;
+  }
+
+  .envelope {
+    width: 340px;
+    height: 220px;
+    background: #2563eb;
+    border-radius: 14px;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.45);
+    overflow: hidden;
+  }
+
+  /* soft inner base */
+  .inner {
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    height: 180px;
+    background: #eaf2ff;
+    border-radius: 10px;
+  }
+
+  /* letter container */
+  .letter {
+    position: absolute;
+    left: 25px;
+    right: 25px;
+    bottom: 25px;
+    height: 160px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+  }
+
+  /* SCROLLABLE MESSAGE */
+  .message {
+    height: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+
+    color: #0f172a;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* nicer scrollbar (optional but looks good) */
+  .message::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .message::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 10px;
+  }
+
+  .message::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 10px;
+  }
+
+  /* subtle shine */
+  .envelope::before {
+    content: "";
+    position: absolute;
+    top: -40%;
+    left: -40%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+      120deg,
+      transparent,
+      rgba(255,255,255,0.15),
+      transparent
+    );
+    transform: rotate(25deg);
+  }
+
+  .label {
+    position: absolute;
+    bottom: -35px;
+    width: 100%;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 13px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="envelope">
+
+  <div class="inner"></div>
+
+  <div class="letter">
+    <div class="message">
+      Hey 💙<br><br>
+
+      I made this little envelope for you.<br><br>
+
+      You are important, even on the days you don’t feel like it.<br><br>
+      And I just wanted to remind you of that.You matter more than you think.Every time you open this, remember:<br>
+      you are important, loved, and thought of more than you know.I LOVE YOU💙<br><br>
+
+      — Yours Rithvika 💙
+<br><br>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="label">A message for you 💌</div>
+
+</body>
+</html>
+
+     
+    
+           
+
+
+
+     
